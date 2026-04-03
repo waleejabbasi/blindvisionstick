@@ -1,0 +1,15 @@
+2026-03-26 15:20:13,477 - INFO - Camera initialized
+2026-03-26 15:20:13,677 - INFO - YOLO model loaded
+2026-03-26 15:20:13,678 - INFO - All systems initialized
+2026-03-26 15:20:17,421 - INFO - VOICE: Professional navigation system ready
+2026-03-26 15:20:17,432 - INFO - System fully operational
+2026-03-26 15:20:26,439 - INFO - VOICE: person close, 41.811023622047244 cm
+2026-03-26 15:20:26,453 - INFO - Alert: person close, 41.811023622047244 cm
+2026-03-26 15:20:30,715 - INFO - VOICE: Low hanging ahead, 60 centimeters
+2026-03-26 15:20:35,391 - INFO - VOICE: Low hanging ahead, 60 centimeters
+2026-03-26 15:20:39,622 - INFO - VOICE: Low hanging ahead, 60 centimeters
+2026-03-26 15:20:44,088 - INFO - VOICE: Low hanging ahead, 60 centimeters
+2026-03-26 15:20:48,327 - INFO - VOICE: Low hanging ahead, 60 centimeters
+2026-03-26 15:20:54,580 - INFO - VOICE: URGENT! knife very close, 10 cm! Stop!
+2026-03-26 15:20:54,592 - INFO - Alert: URGENT! knife very close, 10 cm! Stop!
+2026-03-26 15:20:54,997 - INFO - System shutdown complete

@@ -1,0 +1,24 @@
+# Blind Navigation System - Requirements
+# pip install -r requirements.txt
+
+# Core Computer Vision
+opencv-python>=4.8.0
+
+# YOLOv8 Object Detection
+ultralytics>=8.0.0
+
+# Deep Learning (MiDaS Depth)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Text-to-Speech (Voice System)
+pyttsx3>=2.90
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Optional: For Raspberry Pi Haptic Feedback
+# RPi.GPIO>=0.7.1
+
+# Optional: GPU support (install separately from pytorch.org)
+# torch with CUDA: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
